@@ -48,14 +48,14 @@
     "@tsconfig/create-react-app": "1.0.3",
     "@types/jest": "29.5.14",
     "@types/node": "18.19.130",
-    "@types/react": "18.3.32",
+    "@types/react": "18.3.33",
     "@types/react-dom": "18.3.7",
     "cross-env": "7.0.3",
     "eslint": "8.57.1",
     "eslint-config-timetree": "1.13.0",
     "jest-watch-typeahead": "2.2.2",
     "npm-run-all2": "5.0.2",
-    "prettier": "3.10.2",
+    "prettier": "3.10.3",
     "typescript": "4.9.5"
   },
   "homepage": "."
